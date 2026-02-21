@@ -1,5 +1,5 @@
 # 💫 About Me:
-Bonjour!! 👋 I’m Arpan Samanta<br>🛠️ Trying to debug my life, one bug at a time.<br>💻 Passionate about improving my skills in full-stack web development and data-driven applications.<br>🤖 Currently learning Machine Learning and backend web development.<br>🤝 Open to collaborating on any interesting idea.<br>Pronouns -He/him <br>⚡ Fun fact: I google errors like it’s a competitive sport 🏎️💨
+Bonjour!! 👋 I’m Arpan Samanta<br>🛠️ Trying to debug my life, one bug at a time.<br>💻 Passionate about improving my skills in full-stack web development and data-driven applications.<br>🤖 Currently learning Machine Learning and backend web development.<br>🤝 Open to collaborating on any interesting idea.<br>Pronouns - He/him <br>⚡ Fun fact: I google errors like it’s a competitive sport 🏎️💨
 
 
 ## 🌐 Socials:
